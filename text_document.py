@@ -1,8 +1,8 @@
 from PyQt5.QtGui import QImage, QPainter, QTextDocument
 from PyQt5.QtCore import QSizeF, Qt
-from app.core.document import Document
-from app.core.exceptions import CorruptedFileError
-from app.config import PAGE_CANVAS_SIZE
+from document import Document
+from exceptions import CorruptedFileError
+from config import PAGE_CANVAS_SIZE
 
 
 class TextDocument(Document):

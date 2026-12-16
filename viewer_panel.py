@@ -2,7 +2,7 @@ from PyQt5.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushBut
                                QScrollArea, QLineEdit, QMessageBox)
 from PyQt5.QtGui import QPixmap, QIntValidator
 from PyQt5.QtCore import Qt
-from app.config import RENDER_ZOOM
+from config import RENDER_ZOOM
 
 
 class ViewerPanel(QWidget):

@@ -1,9 +1,9 @@
 import fitz
 import pytest
-from app.core.document_loader import load_document
-from app.core.exceptions import UnsupportedFormatError, DocumentNotFoundError
-from app.core.pdf_document import PDFDocument
-from app.core.text_document import TextDocument
+from document_loader import load_document
+from exceptions import UnsupportedFormatError, DocumentNotFoundError
+from pdf_document import PDFDocument
+from text_document import TextDocument
 
 
 def create_sample_pdf(path, pages=3):

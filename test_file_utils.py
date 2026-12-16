@@ -1,4 +1,4 @@
-from app.utils.file_utils import format_size, get_file_metadata
+from file_utils import format_size, get_file_metadata
 
 
 def test_format_size():
