@@ -1,6 +1,6 @@
 import logging
 import os
-from app.config import BASE_DIR
+from config import BASE_DIR
 
 LOG_PATH = os.path.join(BASE_DIR, "app.log")
 

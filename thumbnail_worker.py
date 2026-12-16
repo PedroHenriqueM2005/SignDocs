@@ -1,9 +1,9 @@
 import logging
 from PyQt5.QtCore import QThread, pyqtSignal, Qt
 from PyQt5.QtGui import QPixmap
-from app.core.document_loader import load_document
-from app.utils.file_utils import get_file_metadata
-from app.config import THUMBNAIL_SIZE
+from document_loader import load_document
+from file_utils import get_file_metadata
+from config import THUMBNAIL_SIZE
 
 logger = logging.getLogger(__name__)
 

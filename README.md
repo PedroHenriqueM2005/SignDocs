@@ -1,150 +1,40 @@
-# SignDocs - Visualizador Universal de Documentos
-aplicativo desktop em Python + PySide6, com suporte a PDF, DOCX, XLSX, PPTX, TXT e imagens (JPG/PNG)
+# SignDocs
 
-<div align="center">
-
-<img src="https://via.placeholder.com/1200x400/1a1a2e/eaeaea?text=SignDocs" alt="Capa do Projeto SignDocs" width="100%">
-
-<div align="center">
-
-<img src="https://via.placeholder.com/1200x400/1a1a2e/eaeaea?text=SignDocs" alt="Capa do Projeto SignDocs" width="100%">
-
-# 📝 SignDocs
-
-### Assinatura e gestão de documentos digitais de forma simples e segura.
-
-<p>
-    <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" alt="Status">
-    <img src="https://img.shields.io/badge/license-MIT-blue" alt="Licença">
-    <img src="https://img.shields.io/github/last-commit/PedroHenriqueM2005/SignDocs" alt="Last Commit">
-</p>
-
-</div>
-
----
-
-## 🚀 Sobre o Projeto
-
-O **SignDocs** é uma solução desenvolvida para facilitar o processo de assinatura e validação de documentos digitais, eliminando a burocracia do papel e trazendo agilidade e segurança para o fluxo de aprovação de arquivos.
-
-O objetivo principal é oferecer uma plataforma intuitiva onde usuários possam enviar, assinar e gerenciar documentos de forma centralizada.
-
-## ✨ Funcionalidades
-
--  Upload de documentos em formato PDF
--  Assinatura digital de arquivos
--  Gerenciamento de status (Pendente, Assinado, Rejeitado)
--  Histórico
-
-## 🛠️ Tecnologias Utilizadas
-
-Este projeto foi construído utilizando as seguintes tecnologias:
-
-| Tecnologia | Descrição |
-| :--- | :--- |
-| **[Linguagem Principal]** | Backend da aplicação |
-| **[Framework]** | Estruturação da API/Frontend |
-| **[Banco de Dados]** | Armazenamento de dados |
-| **Git & GitHub** | Versionamento de código |
-
-## 📂 Estrutura do Projeto
-
-
-
-
-## Sobre o Projeto
-
-O **SignDocs** é uma solução desenvolvida para facilitar o processo de assinatura e validação de documentos digitais, eliminando a burocracia do papel e trazendo agilidade e segurança para o fluxo de aprovação de arquivos.
-
-O objetivo principal é oferecer uma plataforma intuitiva onde usuários possam enviar, assinar e gerenciar documentos de forma centralizada.
-
-##  Funcionalidades
-
--  Upload de documentos em formato PDF
--  Assinatura digital de arquivos
--  Gerenciamento de status (Pendente, Assinado, Rejeitado)
-- Histórico de alterações
-
-
-##  Estrutura do Projeto
-
-
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![PySide6](https://img.shields.io/badge/UI-PySide6-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+Aplicativo desktop em Python para visualizar e organizar documentos, com interface escura e fluxo de assinatura visual de PDFs.
 
 ## Funcionalidades
 
--  **Múltiplos documentos abertos simultaneamente**
--  **Prévia minimalista** (thumbnail + metadados) de cada documento ao selecioná-lo
--  **Navegação por páginas** com botões Anterior/Próxima e campo "Ir para página"
--  **Histórico de arquivos recentes** persistido em banco de dados SQLite
--    Interface limpa e moderna construída com **PySide6 (Qt)**
--    **ON HOLD** Opção de assinar documentos ultilizando-se uma assinatura pré definida pelo usuario. (em desenvolvimento)
+- Abertura de PDFs, documentos Office (via LibreOffice), arquivos TXT e imagens.
+- Visualização multipágina com navegação e histórico local de arquivos recentes (SQLite).
+- Interface dark em Qt, com menus e controles padronizados.
+- Assinatura visual de PDF: desenhe a assinatura, escolha a página e salve uma cópia com sufixo `_assinado`.
 
 ## Instalação
 
-Pré-requisitos
+Requisitos: Python 3.10+ e LibreOffice instalado para conversão de DOC/DOCX, XLS/XLSX e PPT/PPTX.
 
-- Python **3.10 ou superior**
-
-
-### Passo a passo
-
-# Crie um ambiente virtual
-
-python -m venv venv
-
-# Ative o ambiente virtual
-
-# Windows:
-
-venv\Scripts\activate
-
-# Linux/macOS:
-
-source venv/bin/activate
-
-# Instale as dependências
-
+```bash
+python -m venv .venv
+# Windows: .venv\\Scripts\\activate
+# Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
+python main.py
+```
 
-O projeto usa pytest para testes automatizados.
+## Testes
 
-# Execute todos os testes
-
+```bash
 python -m pytest -v
+```
 
-# Execute um arquivo de teste específico
+## Sobre a assinatura
 
-python -m pytest tests/test_document_factory.py -v
+O recurso atual incorpora uma imagem da assinatura manuscrita ao PDF e preserva o arquivo original ao salvar em outro caminho. Trata-se de uma **assinatura eletrônica visual**, não de uma assinatura digital criptográfica com certificado ICP-Brasil e não realiza validação de identidade ou integridade criptográfica.
 
-# Execute com relatório de cobertura (requer pytest-cov)
+## Tecnologias
 
-pip install pytest-cov
+Python, PyQt5, PyMuPDF, SQLite, python-docx, openpyxl, python-pptx e pytest.
 
-python -m pytest --cov=. --cov-report=term-missing
+## Licença
 
-
-## TEC. usadas
-
-Python 3.10+ — linguagem principal
-
-PySide6 — interface gráfica (Qt para Python)
-
-PyMuPDF (fitz) — renderização de PDFs
-
-## Autor Pedro Henrique Martins
-
-Desenvolvido como projeto de estudo/portfólio.
-
-python-docx — leitura de arquivos Word
-
-openpyxl — leitura de planilhas Excel
-
-python-pptx — leitura de apresentações PowerPoint
-
-SQLite — persistência do histórico de arquivos recentes
-
-pytest — testes automatizados
+MIT. Consulte `LICENSE`.

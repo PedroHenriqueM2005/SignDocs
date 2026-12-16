@@ -1,4 +1,4 @@
-from app.database.db_manager import DBManager
+from db_manager import DBManager
 
 
 def test_add_and_get_recent(tmp_path):

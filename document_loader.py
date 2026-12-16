@@ -1,10 +1,10 @@
 import os
-from app.config import SUPPORTED_EXTENSIONS
-from app.core.exceptions import UnsupportedFormatError, DocumentNotFoundError
-from app.core.converters import convert_to_pdf
-from app.core.pdf_document import PDFDocument
-from app.core.image_document import ImageDocument
-from app.core.text_document import TextDocument
+from config import SUPPORTED_EXTENSIONS
+from exceptions import UnsupportedFormatError, DocumentNotFoundError, ConversionError
+from converters import convert_to_pdf
+from pdf_document import PDFDocument
+from image_document import ImageDocument
+from text_document import TextDocument
 
 
 def load_document(file_path: str):

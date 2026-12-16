@@ -4,8 +4,8 @@ import subprocess
 import tempfile
 import hashlib
 import logging
-from app.config import CACHE_DIR
-from app.core.exceptions import ConversionError
+from config import CACHE_DIR
+from exceptions import ConversionError
 
 logger = logging.getLogger(__name__)
 

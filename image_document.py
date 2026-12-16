@@ -1,6 +1,6 @@
 from PyQt5.QtGui import QImage
-from app.core.document import Document
-from app.core.exceptions import CorruptedFileError
+from document import Document
+from exceptions import CorruptedFileError
 
 
 class ImageDocument(Document):
