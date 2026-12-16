@@ -13,16 +13,17 @@ class SignaturePad(QWidget):
         self.setMinimumSize(480, 190)
         self.setStyleSheet("background:#fff; border:1px solid #465064; border-radius:8px;")
         self._pixmap = QPixmap(self.size())
-        self._pixmap.fill(Qt.white)
+        self._pixmap.fill(Qt.transparent)
         self._last_point = None
         self._has_stroke = False
 
     def resizeEvent(self, event):
         if self._pixmap.size() != self.size():
             new_pixmap = QPixmap(self.size())
-            new_pixmap.fill(Qt.white)
+            new_pixmap.fill(Qt.transparent)
             painter = QPainter(new_pixmap)
-            painter.drawPixmap(0, 0, self._pixmap)
+            painter.fillRect(self.rect(), Qt.white)
+        painter.drawPixmap(0, 0, self._pixmap)
             painter.end()
             self._pixmap = new_pixmap
         super().resizeEvent(event)
@@ -51,7 +52,7 @@ class SignaturePad(QWidget):
         painter.end()
 
     def clear(self):
-        self._pixmap.fill(Qt.white)
+        self._pixmap.fill(Qt.transparent)
         self._has_stroke = False
         self.update()
 
